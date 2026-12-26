@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VocalLog 개인정보처리방침</title>
+  <meta name="description" content="VocalLog는 어떤 개인정보도 수집하지 않습니다. 모든 기록과 녹음 파일은 기기 안에만 저장됩니다." />
+  <style>
+    :root {
+      --bg: #f7f6f3;
+      --surface: #ffffff;
+      --text: #1c1c1e;
+      --sub: #6b6b70;
+      --faint: #a3a1a8;
+      --border: #ece9e3;
+      --primary: #4a3a8f;
+      --primary-soft: #eeeaf9;
+      --accent: #f26b5b;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+      line-height: 1.7;
+      font-size: 16px;
+      word-break: keep-all;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+    .mark {
+      width: 52px; height: 52px; border-radius: 15px;
+      background: linear-gradient(140deg, #604cb8, #241b52);
+      display: flex; align-items: center; justify-content: center; gap: 3px;
+      flex: 0 0 auto;
+    }
+    .mark span { display: block; width: 4px; border-radius: 3px; background: #f7f4ee; }
+    .mark span:nth-child(1) { height: 12px; }
+    .mark span:nth-child(2) { height: 22px; }
+    .mark span:nth-child(3) { height: 32px; background: #ff8a75; }
+    .mark span:nth-child(4) { height: 22px; }
+    .mark span:nth-child(5) { height: 12px; }
+    .eyebrow { font-size: 11px; font-weight: 800; letter-spacing: 1.8px; color: var(--primary); margin: 0; }
+    h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.6px; margin: 2px 0 0; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 26px;
+      box-shadow: 0 6px 18px rgba(28, 28, 30, 0.05);
+    }
+    .summary {
+      background: var(--primary-soft);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 24px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .summary small { display: block; font-weight: 600; color: var(--sub); margin-top: 4px; font-size: 13px; }
+    h2 { font-size: 18px; font-weight: 800; margin: 30px 0 8px; letter-spacing: -0.2px; }
+    h2:first-of-type { margin-top: 0; }
+    p { margin: 8px 0; }
+    ul { margin: 8px 0; padding-left: 20px; }
+    li { margin: 5px 0; }
+    .meta { color: var(--sub); font-size: 14px; margin: 0 0 22px; }
+    .muted { color: var(--sub); }
+    a { color: var(--primary); font-weight: 600; }
+    footer { text-align: center; color: var(--faint); font-size: 13px; margin-top: 28px; }
+    footer strong { color: var(--sub); display: block; margin-bottom: 4px; }
+    @media (max-width: 480px) {
+      .wrap { padding: 28px 16px 48px; }
+      .card { padding: 22px 18px; }
+      h1 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="mark" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+      <div>
+        <p class="eyebrow">VOCALLOG</p>
+        <h1>개인정보처리방침</h1>
+      </div>
+    </header>
+
+    <div class="card">
+      <p class="meta">최종 업데이트: 2026년 12월 26일 · 시행일: 2027년 1월 1일</p>
+
+      <div class="summary">
+        VocalLog는 어떤 개인정보도 수집하지 않습니다.
+        <small>계정도, 서버도, 광고도, 분석 도구도 없어요. 기록과 녹음 파일은 오직 이용자의 기기 안에만 저장되고 외부로 전송되지 않습니다.</small>
+      </div>
+
+      <h2>1. 수집하는 개인정보</h2>
+      <p>VocalLog(이하 “앱”)는 어떠한 개인정보도 수집하지 않습니다.</p>
+      <ul>
+        <li>회원가입, 로그인, 계정이 없습니다.</li>
+        <li>이름, 전화번호, 이메일, 위치, 연락처 등 기기 정보에 접근하지 않습니다.</li>
+        <li>서버로 전송되는 데이터가 없습니다.</li>
+      </ul>
+
+      <h2>2. 데이터의 저장</h2>
+      <p>이용자가 앱에 입력한 곡명, 가수명, 장소, 키, 연습 시간, 목 컨디션, 점수, 메모, 날짜 정보는 <strong>오직 이용자의 기기 내부 저장소(AsyncStorage)에만</strong> 저장됩니다.</p>
+      <ul>
+        <li>이 데이터는 외부로 전송되지 않으며, 운영자도 볼 수 없습니다.</li>
+        <li>앱을 삭제하면 기기에 저장된 모든 데이터가 함께 삭제됩니다.</li>
+        <li>이용자가 기록 화면에서 직접 녹음한 목소리 파일도 <strong>기기 내부의 앱 전용 문서 폴더(recordings/)</strong>에만 저장되며, 외부 서버로 전송되지 않습니다.</li>
+      </ul>
+
+      <h2>3. 마이크 권한과 녹음 파일</h2>
+      <p>VocalLog는 연습한 목소리를 기기 안에 녹음하고 다시 들을 수 있는 기능을 제공합니다. 마이크 접근 권한은 이용자가 <strong>“녹음 시작” 버튼을 눌렀을 때만</strong> 요청합니다.</p>
+      <ul>
+        <li>마이크 권한을 허용하지 않아도 녹음 이외의 모든 기능(기록·리포트·애창곡·데이터 내보내기)은 그대로 사용할 수 있습니다.</li>
+        <li>녹음 파일은 이용자의 기기 안에 있는 앱 전용 문서 폴더에만 보관되며, 외부 서버로 전송되거나 운영자에게 전달되지 않습니다.</li>
+        <li>한 번에 녹음할 수 있는 길이는 최대 120분(2시간)입니다. 녹음 중 화면을 잠그거나 다른 앱으로 전환해도 녹음이 계속되며, 이용자가 정지하거나 최대 길이(120분)에 도달하면 종료·저장됩니다. 다만 전화 수신, 다른 마이크 앱, 배터리 부족, 운영체제의 강제 종료 등으로 녹음이 중단될 수 있습니다.</li>
+        <li>화면 잠금·앱 전환 중 녹음 유지를 위해 iOS 백그라운드 오디오 모드(UIBackgroundModes: audio)를 사용합니다. 재생을 위한 백그라운드 모드는 사용하지 않습니다.</li>
+        <li>이용자가 녹음을 삭제하거나 녹음이 연결된 기록을 삭제하면 해당 녹음 파일도 기기에서 함께 삭제됩니다. 앱의 “전체 데이터 초기화”를 실행하면 저장된 모든 녹음 파일도 함께 삭제됩니다.</li>
+        <li>앱을 삭제하면 기기에 저장된 녹음 파일도 함께 삭제됩니다.</li>
+        <li>VocalLog는 녹음 파일을 광고·분석·인공지능 학습 등 어떤 목적으로도 외부에 전송하지 않습니다.</li>
+        <li>녹음 파일은 이용자 본인의 목소리이며, 원곡 음원이나 반주(MR) 파일을 배포·제공하지 않습니다.</li>
+      </ul>
+
+      <h2>4. 데이터 내보내기</h2>
+      <p>앱은 이용자가 <strong>“데이터 내보내기(JSON)”를 직접 선택한 경우에 한해</strong>, 저장된 기록을 JSON 파일로 만들어 이용자의 기기에서 iOS 공유 시트를 통해 이용자가 선택한 대상으로 보낼 수 있게 합니다. 이 과정은 이용자의 기기 안에서 이루어지며, 운영자는 어떤 데이터도 받지 않습니다. 내보내기 파일에는 녹음 파일 자체가 아니라 녹음의 경로·길이 정보만 포함됩니다.</p>
+
+      <h2>5. 제3자 제공 및 분석 도구</h2>
+      <p>앱은 제3자에게 개인정보를 제공하지 않으며, 광고 네트워크·분석 도구·트래킹 기술을 사용하지 않습니다.</p>
+
+      <h2>6. 아동의 개인정보</h2>
+      <p>앱은 아동을 포함한 누구의 개인정보도 수집하지 않습니다.</p>
+
+      <h2>7. 방침의 변경</h2>
+      <p>본 방침이 변경되는 경우 앱 업데이트 및 이 페이지를 통해 공지합니다.</p>
+
+      <h2>8. 문의</h2>
+      <p>개인정보처리방침에 관한 문의는 아래 이메일로 연락해 주세요.</p>
+      <p>이메일: <a href="mailto:jookh0815@naver.com">jookh0815@naver.com</a></p>
+    </div>
+
+    <footer>
+      <strong>VocalLog</strong>
+      계정 없이, 기기 안에만. · Version 1.0.0
+    </footer>
+  </div>
+</body>
+</html>
